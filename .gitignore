@@ -78,3 +78,10 @@ data/
 .pinecone/
 .weaviate/
 
+# Homework results
+add_documents_result.txt
+test_search_result.txt
+analysis_result.txt
+add_documents.log
+test_search.log
+
