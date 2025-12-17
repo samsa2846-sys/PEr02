@@ -85,3 +85,11 @@ analysis_result.txt
 add_documents.log
 test_search.log
 
+# Personal documents (user's files)
+my_documents/
+*.txt
+!test_data.txt
+!test_data/**/*.txt
+!README*.txt
+!HOW_TO*.txt
+
